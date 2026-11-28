@@ -1,0 +1,2012 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-11-28T20:29:49Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/107384013",
+      "properties": {
+        "@id": "way/107384013",
+        "addr:city": "Kirkland",
+        "addr:housenumber": "217",
+        "addr:postcode": "98033",
+        "addr:state": "WA",
+        "addr:street": "Central Way",
+        "building": "yes",
+        "check_date": "2024-06-16",
+        "name": "Eastside Trains",
+        "opening_hours": "Mo-Sa 10:00-17:00",
+        "shop": "toys",
+        "website": "https://www.eastsidetrains.com/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2052501,
+          47.6768168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/316480823",
+      "properties": {
+        "@id": "way/316480823",
+        "addr:city": "Redmond",
+        "addr:housenumber": "15752",
+        "addr:postcode": "98052",
+        "addr:street": "Redmond Way Northeast",
+        "building": "retail",
+        "building:levels": "1",
+        "name": "Snapdoodle Toys",
+        "opening_hours": "Su 10:00-18:00; Mo-Fr 10:00-19:00; Sa 09:00-19:00",
+        "phone": "+1-425-869-9713",
+        "shop": "toys",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1305931,
+          47.6753821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/353916146",
+      "properties": {
+        "@id": "way/353916146",
+        "addr:city": "Kent",
+        "addr:housenumber": "418",
+        "addr:postcode": "98032",
+        "addr:state": "WA",
+        "addr:street": "Ramsay Way",
+        "brand": "GameStop",
+        "brand:wikidata": "Q202210",
+        "check_date": "2026-10-14",
+        "indoor": "room",
+        "level": "0",
+        "name": "GameStop",
+        "opening_hours": "Mo-Th 12:00-21:00; Su 12:00-21:00; Fr,Sa 10:00-21:00",
+        "shop": "video_games",
+        "website": "https://www.gamestop.com/store/us/wa/kent/3585/kent-station-gamestop",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2345681,
+          47.3843404
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/353930775",
+      "properties": {
+        "@id": "way/353930775",
+        "addr:city": "Kent",
+        "addr:housenumber": "417",
+        "addr:postcode": "98032",
+        "addr:state": "WA",
+        "addr:street": "Ramsay Way",
+        "brand": "Warhammer",
+        "brand:wikidata": "Q587270",
+        "check_date:opening_hours": "2025-08-18",
+        "indoor": "room",
+        "level": "0",
+        "name": "Warhammer",
+        "opening_hours": "Tu-Fr 12:00-19:00; Sa 12:00-20:00",
+        "shop": "games",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2353824,
+          47.3846865
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/366835758",
+      "properties": {
+        "@id": "way/366835758",
+        "addr:city": "Renton",
+        "addr:housenumber": "727",
+        "addr:postcode": "98057",
+        "addr:state": "WA",
+        "addr:street": "North 10th Street",
+        "addr:unit": "A",
+        "brand": "GameStop",
+        "brand:wikidata": "Q202210",
+        "check_date": "2026-10-25",
+        "indoor": "room",
+        "level": "0",
+        "name": "GameStop",
+        "opening_hours": "Mo-Sa 12:00-21:00; Su 12:00-20:00",
+        "shop": "video_games",
+        "website": "https://www.gamestop.com/store/us/wa/renton/7841/renton-landing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2055393,
+          47.4977084
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/415188564",
+      "properties": {
+        "@id": "way/415188564",
+        "indoor": "room",
+        "level": "0",
+        "name": "Unlock the Con",
+        "shop": "collector",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2470589,
+          47.2999365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/415188632",
+      "properties": {
+        "@id": "way/415188632",
+        "addr:unit": "1108",
+        "check_date:opening_hours": "2026-01-02",
+        "indoor": "room",
+        "level": "0",
+        "name": "Community Convention Center",
+        "old_name": "Arts of Love",
+        "opening_hours:signed": "no",
+        "shop": "toys",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2449466,
+          47.2982565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/441028241",
+      "properties": {
+        "@id": "node/441028241",
+        "addr:city": "Seattle",
+        "addr:housenumber": "4707",
+        "addr:postcode": "98116",
+        "addr:state": "WA",
+        "addr:street": "California Avenue Southwest",
+        "addr:unit": "B",
+        "check_date": "2025-12-17",
+        "cuisine": "coffee_shop",
+        "diet:gluten_free": "yes",
+        "diet:vegan": "yes",
+        "name": "The Missing Piece",
+        "shop": "games",
+        "source": "King County GIS;data.seattle.gov",
+        "website": "https://www.themissingpiecegames.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3872868,
+          47.5608924
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/457863529",
+      "properties": {
+        "@id": "way/457863529",
+        "addr:unit": "O-12",
+        "check_date": "2024-10-14",
+        "indoor": "room",
+        "level": "0",
+        "name": "Game Over Video Games",
+        "shop": "video_games",
+        "website": "https://gameovervideogames.com/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1303436,
+          47.6208064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/457863531",
+      "properties": {
+        "@id": "way/457863531",
+        "addr:unit": "B2",
+        "brand": "GameStop",
+        "brand:wikidata": "Q202210",
+        "check_date": "2024-10-24",
+        "indoor": "room",
+        "level": "0",
+        "name": "GameStop",
+        "opening_hours": "Mo-Sa 10:00-21:00; Su 11:00-18:00",
+        "shop": "video_games",
+        "website": "https://www.gamestop.com/store/us/wa/bellevue/728/crossroads-mall-bellevue-gamestop",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1284275,
+          47.6173014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/502537480",
+      "properties": {
+        "@id": "way/502537480",
+        "brand": "GameStop",
+        "brand:wikidata": "Q202210",
+        "indoor": "room",
+        "indoor:level": "1",
+        "level": "1",
+        "name": "GameStop",
+        "shop": "video_games",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2588876,
+          47.4584101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/640703453",
+      "properties": {
+        "@id": "way/640703453",
+        "addr:city": "Kent",
+        "addr:housenumber": "12135",
+        "addr:postcode": "98030",
+        "addr:state": "WA",
+        "addr:street": "Southeast Kent Kangley Road",
+        "building": "yes",
+        "name": "Bricks & Wheels",
+        "phone": "+1-253-277-4085",
+        "shop": "toys",
+        "website": "https://bricksandwheels.com/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1789277,
+          47.3639446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1158400559",
+      "properties": {
+        "@id": "node/1158400559",
+        "addr:city": "Seattle",
+        "addr:country": "US",
+        "addr:housenumber": "4547",
+        "addr:postcode": "98105",
+        "addr:state": "WA",
+        "addr:street": "University Way Northeast",
+        "check_date": "2025-11-21",
+        "check_date:opening_hours": "2025-11-21",
+        "name": "Al's Music & Games",
+        "opening_hours": "Mo-Su 11:00-21:00",
+        "phone": "+1-206-547-3870",
+        "shop": "electronics",
+        "start_date": "1974",
+        "website": "https://www.hifilofi.shop/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3132834,
+          47.6626509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1365269574",
+      "properties": {
+        "@id": "way/1365269574",
+        "addr:city": "Kirkland",
+        "addr:housenumber": "11901",
+        "addr:postcode": "98034",
+        "addr:state": "WA",
+        "addr:street": "Northeast Village Plaza",
+        "addr:unit": "Suite B-175",
+        "building:part": "retail",
+        "level": "0",
+        "name": "Snapdoodle Toys & Games",
+        "opening_hours": "Mo-Fr 11:00-20:00; Sa 10:00-20:00; Su 11:00-18:00",
+        "phone": "+1-425-285-9366",
+        "shop": "toys",
+        "website": "https://snapdoodletoys.com",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1799811,
+          47.7124996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1439009080",
+      "properties": {
+        "@id": "node/1439009080",
+        "addr:city": "Seattle",
+        "addr:housenumber": "120",
+        "addr:postcode": "98103",
+        "addr:street": "North 85th Street",
+        "check_date": "2025-11-22",
+        "name": "Snapdoodle Toys & Games Seattle",
+        "old_name": "Top Ten Toys",
+        "opening_hours": "Mo-Sa 10:00-19:00; Su 10:00-18:00",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "phone": "+1-206-782-0098",
+        "shop": "toys",
+        "website": "https://snapdoodletoys.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3570102,
+          47.6909885
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1756938414",
+      "properties": {
+        "@id": "node/1756938414",
+        "name": "West Coast Sports Cards",
+        "shop": "toys"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3076679,
+          47.3207361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1764554090",
+      "properties": {
+        "@id": "node/1764554090",
+        "name": "Manga Spot",
+        "opening_hours": "Mo-Th 10:00-19:00; Fr-Sa 10:00-20:00; Su 10:00-18:00",
+        "shop": "anime"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.795158,
+          47.4919453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1789194510",
+      "properties": {
+        "@id": "node/1789194510",
+        "name": "Fantasium Comics & Games",
+        "shop": "books"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3151834,
+          47.3010234
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2019051176",
+      "properties": {
+        "@id": "node/2019051176",
+        "addr:city": "Seattle",
+        "addr:housenumber": "2203",
+        "addr:postcode": "98109",
+        "addr:street": "Queen Anne Avenue North",
+        "check_date": "2025-08-14",
+        "name": "Blue Highway Games",
+        "opening_hours": "Mo-Th,Su 10:00-21:00; Fr-Sa 10:00-23:00; Su[-1] 10:00-20:00; PH off",
+        "phone": "+1-206-282-0540",
+        "shop": "games",
+        "source": "King County GIS",
+        "website": "https://bluehighwaygames.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3571008,
+          47.6385835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2077272327",
+      "properties": {
+        "@id": "node/2077272327",
+        "addr:city": "Seattle",
+        "addr:country": "US",
+        "addr:housenumber": "113",
+        "addr:postcode": "98102",
+        "addr:state": "WA",
+        "addr:street": "Broadway East",
+        "books": "comic;rpg;graphic_novels;manga",
+        "check_date": "2025-04-03",
+        "description": "PC&G is a friendly, independent, LGBTQ-owned shop that carries a wide variety of comics, tabletop games, CCGs, RPGs, miniatures, and collectibles. There are tables for play, and frequent events include RPG nights and Magic: the Gathering tournaments.",
+        "internet_access": "wlan",
+        "lgbtq": "welcome",
+        "lgbtq:signed": "yes",
+        "name": "Phoenix Comics & Games",
+        "opening_hours": "Mo-Fr 11:00-22:00; Sa,Su 10:00-21:00",
+        "phone": "+1 206-328-4554",
+        "shop": "books",
+        "toilets": "yes",
+        "toilets:description": "behind blue door labeled \"exit\"",
+        "toilets:unisex": "yes",
+        "website": "https://shop.phoenixseattle.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3210517,
+          47.6191274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2084051215",
+      "properties": {
+        "@id": "node/2084051215",
+        "addr:city": "Kenmore",
+        "addr:housenumber": "4330",
+        "addr:postcode": "98028",
+        "addr:state": "WA",
+        "addr:street": "NE Bothell Way",
+        "check_date": "2025-02-06",
+        "name": "Snapdoodle",
+        "phone": "+1-425-408-0021",
+        "shop": "toys",
+        "website": "https://snapdoodletoys.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2424423,
+          47.7574894
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2138389827",
+      "properties": {
+        "@id": "node/2138389827",
+        "addr:city": "Seattle",
+        "addr:housenumber": "5105",
+        "addr:postcode": "98107",
+        "addr:street": "Leary Avenue Northwest",
+        "amenity": "bar",
+        "check_date": "2026-08-04",
+        "check_date:opening_hours": "2026-08-04",
+        "contact:yelp": "http://www.yelp.com/biz/cafe-mox-seattle-2?nb=1",
+        "name": "Mox Boarding House",
+        "opening_hours": "Mo-Th 11:00-22:00; Fr 11:00-24:00; Sa 10:00-24:00; Su 10:00-22:00",
+        "outdoor_seating": "yes",
+        "phone": "+1-206-436-0540",
+        "shop": "games",
+        "source": "King County GIS",
+        "website": "https://www.moxboardinghouse.com/ballard/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.38047,
+          47.6649868
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2158750797",
+      "properties": {
+        "@id": "node/2158750797",
+        "addr:city": "Seattle",
+        "addr:country": "US",
+        "addr:housenumber": "911",
+        "addr:postcode": "98122",
+        "addr:state": "WA",
+        "addr:street": "East Pine Street",
+        "name": "Loot Table Caf\u00e9",
+        "opening_hours": "Mo,We-Su 12:00-23:00",
+        "phone": "+1-206-741-3282",
+        "shop": "games",
+        "website": "https://loottablecafe.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3200407,
+          47.6151211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2323790041",
+      "properties": {
+        "@id": "node/2323790041",
+        "addr:city": "Seattle",
+        "addr:housenumber": "4341",
+        "addr:postcode": "98105",
+        "addr:state": "WA",
+        "addr:street": "University Way Northeast",
+        "check_date": "2025-11-21",
+        "name": "Pink Gorilla",
+        "opening_hours": "Mo-Sa 11:00-21:00; Su 11:00-19:00",
+        "opening_hours:signed": "no",
+        "phone": "+1-206-547-5790",
+        "shop": "video_games",
+        "website": "https://pinkgorillagames.com/",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3133221,
+          47.6610264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2328651087",
+      "properties": {
+        "@id": "node/2328651087",
+        "addr:city": "Seattle",
+        "addr:housenumber": "9901",
+        "addr:postcode": "98103",
+        "addr:street": "Aurora Avenue North",
+        "check_date": "2023-11-07",
+        "name": "Game Gurus",
+        "opening_hours": "Mo-Tu off; We-Th,Su 12:00-18:00; Fr-Sa 12:00-20:00",
+        "shop": "games",
+        "source": "King County GIS;data.seattle.gov",
+        "website": "https://seattlegamegurus.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3450908,
+          47.7011406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2367594053",
+      "properties": {
+        "@id": "node/2367594053",
+        "addr:city": "Bothell",
+        "addr:housenumber": "10234",
+        "addr:postcode": "98011",
+        "addr:street": "Main Street",
+        "amenity": "cafe",
+        "club": "board_games",
+        "contact:facebook": "zulusgames",
+        "cuisine": "grill",
+        "indoor_seating": "yes",
+        "internet_access": "wlan",
+        "level": "1",
+        "name": "Zulu's Board Game Cafe",
+        "opening_hours": "Mo-We 12:00-23:00, Th-Fr 12:00-24:00, Sa 10:00-24:00, Su 10:00-20:00",
+        "outdoor_seating": "yes",
+        "phone": "+1-425-818-8122",
+        "source": "King County GIS;data.seattle.gov",
+        "toilets:wheelchair": "yes",
+        "website": "https://zulusgames.com",
+        "website:menu": "https://zulusgames.com/pages/menu",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2023639,
+          47.7604964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2374136147",
+      "properties": {
+        "@id": "node/2374136147",
+        "addr:city": "Seattle",
+        "addr:housenumber": "831",
+        "addr:postcode": "98144",
+        "addr:state": "WA",
+        "addr:street": "Hiawatha Place South",
+        "name": "Crow's Nest Comics",
+        "opening_hours": "Th,Fr 15:00-20:00; Sa,Su 12:00-18:00",
+        "shop": "books",
+        "source": "King County GIS;data.seattle.gov",
+        "website": "https://crowsnest.quest/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3098111,
+          47.5950665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2380701867",
+      "properties": {
+        "@id": "node/2380701867",
+        "addr:city": "Renton",
+        "addr:housenumber": "227",
+        "addr:postcode": "98057",
+        "addr:state": "WA",
+        "addr:street": "Wells Avenue South",
+        "check_date": "2023-02-17",
+        "name": "D-Pad Retro Gaming & Collectibles",
+        "opening_hours": "Mo-Fr 11:00-18:00; Sa-Su 11:00-16:00",
+        "shop": "video_games",
+        "source": "King County GIS",
+        "website": "https://dpadretrogaming.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2055851,
+          47.48022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2380701896",
+      "properties": {
+        "@id": "node/2380701896",
+        "addr:city": "Renton",
+        "addr:housenumber": "918",
+        "addr:postcode": "98057",
+        "addr:state": "WA",
+        "addr:street": "South 3rd Street",
+        "check_date": "2026-04-25",
+        "name": "Game-Xplosion.com",
+        "opening_hours": "Mo-Tu,Th off; We,Fr-Su 12:30-19:00",
+        "shop": "video_games",
+        "source": "King County GIS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2047823,
+          47.4797722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2434527300",
+      "properties": {
+        "@id": "node/2434527300",
+        "addr:city": "Seattle",
+        "addr:country": "US",
+        "addr:housenumber": "524",
+        "addr:postcode": "98104",
+        "addr:state": "WA",
+        "addr:street": "South King Street",
+        "check_date": "2026-10-06",
+        "check_date:opening_hours": "2026-10-06",
+        "name": "International Model Toys",
+        "note": "hobby shop",
+        "opening_hours": "11:30-19:30",
+        "phone": "+1-206-682-8534",
+        "shop": "toys",
+        "website": "https://www.aeroaces.com/internationalmodeltoys.htm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3265944,
+          47.5984652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2461131971",
+      "properties": {
+        "@id": "node/2461131971",
+        "addr:city": "Seattle",
+        "addr:country": "US",
+        "addr:housenumber": "501",
+        "addr:postcode": "98122",
+        "addr:state": "WA",
+        "addr:street": "East Pine Street",
+        "addr:unit": "Suite 101",
+        "check_date": "2026-10-03",
+        "name": "Chibi Tings",
+        "opening_hours": "Tu-Th,Su 15:00-22:00; Fr 15:00-24:00; Sa 13:00-24:00",
+        "shop": "toys",
+        "website": "https://www.chibitings.com/",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3253068,
+          47.6150846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2463139458",
+      "properties": {
+        "@id": "node/2463139458",
+        "addr:city": "Seattle",
+        "addr:housenumber": "6823",
+        "addr:postcode": "98115",
+        "addr:street": "Oswego Place Northeast",
+        "addr:unit": "2",
+        "name": "ReLoved Gaming and Electronics",
+        "opening_hours": "Mo-Su 10:00-18:00",
+        "phone": "+1-206-426-7066",
+        "shop": "video_games",
+        "source": "King County GIS;data.seattle.gov",
+        "website": "https://relovedgaming.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3232679,
+          47.6784565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2463977939",
+      "properties": {
+        "@id": "node/2463977939",
+        "addr:city": "Seattle",
+        "addr:housenumber": "8926",
+        "addr:postcode": "98115",
+        "addr:state": "WA",
+        "addr:street": "Roosevelt Way Northeast",
+        "name": "Math 'n' Stuff",
+        "note": "yes, the hours are indeed that odd because:  \"What's with the strage hours? We operate on PRIME TIME! (Get it? All the times are prime numbers?)\"",
+        "opening_hours": "Tu-Fr 10:51-18:01; Sa 09:53-17:03; Su 11:51-17:09",
+        "shop": "games",
+        "source": "King County GIS;data.seattle.gov",
+        "website": "https://mathnificent.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.317334,
+          47.6938621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2703202976",
+      "properties": {
+        "@id": "node/2703202976",
+        "addr:city": "Redmond",
+        "addr:housenumber": "16507",
+        "addr:postcode": "98052",
+        "addr:street": "Northeast 74th Street",
+        "level": "0",
+        "name": "Marymoor Games",
+        "note": "Board games, puzzles, cards, dice, gaming accessories, geek gifts, and so much more!",
+        "opening_hours": "Su 11:00-19:00; Mo-We 10:00-21:00; Th 10:00-22:00; Fr 10:00+; Sa 10:00-21:00",
+        "phone": "+1-425-497-9180",
+        "shop": "toys",
+        "source": "www.unclesgames.com/redmond",
+        "website": "https://www.unclesgames.com/",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1200285,
+          47.6698683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2703661948",
+      "properties": {
+        "@id": "node/2703661948",
+        "addr:city": "Seattle",
+        "addr:country": "US",
+        "addr:housenumber": "501",
+        "addr:postcode": "98122",
+        "addr:state": "WA",
+        "addr:street": "East Pine Street",
+        "amenity": "bar",
+        "check_date": "2026-10-03",
+        "check_date:opening_hours": "2026-02-17",
+        "name": "The Tilted Table",
+        "opening_hours": "Mo-Th 16:00-23:00; Fr 16:00-01:00; Sa 14:00-01:00; Su 14:00-23:00",
+        "payment:american_express": "yes",
+        "payment:discover_card": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "shop": "games",
+        "smoking": "no",
+        "website": "https://www.gammaraygamestore.com/",
+        "wheelchair": "limited",
+        "wikidata": "Q113066105"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3251369,
+          47.6150856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2990005579",
+      "properties": {
+        "@id": "node/2990005579",
+        "addr:unit": "100",
+        "brand": "GameStop",
+        "brand:wikidata": "Q202210",
+        "check_date": "2025-07-11",
+        "name": "GameStop",
+        "shop": "video_games",
+        "website": "https://www.gamestop.com/store/us/wa/tukwila/817/andover-park-tukwila-gamestop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2522804,
+          47.4555515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2995180484",
+      "properties": {
+        "@id": "node/2995180484",
+        "addr:city": "Seattle",
+        "addr:housenumber": "6317 1/2",
+        "addr:postcode": "98115",
+        "addr:state": "WA",
+        "addr:street": "Roosevelt Way Northeast",
+        "check_date": "2025-11-22",
+        "email": "dante@chanceencounter.games",
+        "name": "Chance Encounter Games",
+        "opening_hours": "Mo-Tu off; We-Su 13:00-22:00",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "shop": "games",
+        "source:addr:id": "1029879",
+        "website": "https://chanceencounter.games"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3175376,
+          47.6747561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3006173110",
+      "properties": {
+        "@id": "node/3006173110",
+        "addr:city": "Seattle",
+        "addr:housenumber": "510",
+        "addr:postcode": "98104",
+        "addr:state": "WA",
+        "addr:street": "Occidental Avenue South",
+        "check_date": "2026-10-06",
+        "name": "Going Twice",
+        "shop": "collector",
+        "source:addr:id": "1077252",
+        "website": "https://www.goingtwice.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3330506,
+          47.5979878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3157335396",
+      "properties": {
+        "@id": "node/3157335396",
+        "addr:housenumber": "14132",
+        "name": "Sir Lonebuck's House of Comics & Geekery",
+        "shop": "books"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1513397,
+          47.7554929
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3326301544",
+      "properties": {
+        "@id": "node/3326301544",
+        "addr:city": "Kirkland",
+        "addr:housenumber": "12525",
+        "addr:postcode": "98034",
+        "addr:street": "Totem Lake Boulevard",
+        "brand": "GameStop",
+        "brand:wikidata": "Q202210",
+        "name": "GameStop",
+        "shop": "video_games",
+        "website": "https://www.gamestop.com/store/us/wa/kirkland/7852/totem-lake"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.181719,
+          47.7109291
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3339250828",
+      "properties": {
+        "@id": "node/3339250828",
+        "addr:city": "Kirkland",
+        "addr:housenumber": "11232",
+        "addr:postcode": "98033",
+        "addr:street": "120th Avenue Northeast",
+        "addr:unit": "107",
+        "name": "Bel-Kirk Stamp, Coin & Comics",
+        "shop": "collector",
+        "website": "https://belkirkstamps.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1808622,
+          47.7015199
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3390526764",
+      "properties": {
+        "@id": "node/3390526764",
+        "addr:city": "Seattle",
+        "addr:country": "US",
+        "addr:state": "WA",
+        "addr:street": "Northeast Northgate Way",
+        "addr:unit": "E",
+        "name": "Bricks & Minifigs",
+        "shop": "toys"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3226377,
+          47.7084114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3605902874",
+      "properties": {
+        "@id": "node/3605902874",
+        "addr:city": "Tukwila",
+        "addr:housenumber": "17774",
+        "addr:postcode": "98188",
+        "addr:state": "WA",
+        "addr:street": "Southcenter Parkway",
+        "check_date": "2025-12-14",
+        "name": "Hobby Town",
+        "opening_hours": "Mo-Sa 10:00-20:00; Su 11:00-18:00",
+        "shop": "craft",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2605647,
+          47.4444132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3620469153",
+      "properties": {
+        "@id": "node/3620469153",
+        "addr:city": "Kent",
+        "addr:housenumber": "26137",
+        "addr:postcode": "98030",
+        "addr:state": "WA",
+        "addr:street": "104th Avenue Southeast",
+        "brand": "GameStop",
+        "brand:wikidata": "Q202210",
+        "name": "GameStop",
+        "opening_hours": "Mo-Sa 10:00-21:00; Su 11:00-18:00",
+        "shop": "video_games",
+        "website": "https://www.gamestop.com/store/us/wa/kent/445/canyon-ridge-gamestop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.204798,
+          47.3669584
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3708689890",
+      "properties": {
+        "@id": "node/3708689890",
+        "addr:housenumber": "18111",
+        "addr:street": "East Valley Highway",
+        "check_date": "2025-01-01",
+        "name": "Sweet Kitty: The Anime Store",
+        "opening_hours": "Mo-Sa 11:00-19:00; Su 12:00-18:00",
+        "shop": "comics"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2217079,
+          47.4403133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3884179765",
+      "properties": {
+        "@id": "node/3884179765",
+        "addr:housenumber": "12678",
+        "addr:street": "Southeast 38th Street",
+        "addr:unit": "B",
+        "check_date": "2025-04-03",
+        "name": "Bricks and Wheels",
+        "opening_hours": "Mo,We-Sa 10:00-19:00; Tu off; Su 10:00-17:00",
+        "phone": "+1-425-643-8028",
+        "shop": "toys",
+        "website": "https://www.bricksandwheels.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1704912,
+          47.5770088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3947155928",
+      "properties": {
+        "@id": "node/3947155928",
+        "addr:housenumber": "661",
+        "addr:street": "120th Avenue Northeast",
+        "addr:unit": "13B",
+        "check_date": "2026-01-27",
+        "name": "Collectors Corner NW",
+        "shop": "collector",
+        "website": "https://collectorscornernw.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.180816,
+          47.6159044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4162465512",
+      "properties": {
+        "@id": "node/4162465512",
+        "addr:unit": "1244",
+        "brand": "Go! Games & Toys",
+        "brand:wikidata": "Q108312837",
+        "check_date:opening_hours": "2025-09-25",
+        "indoor": "yes",
+        "level": "0",
+        "name": "Go! Games & Toys",
+        "opening_hours:signed": "no",
+        "shop": "toys",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.246757,
+          47.2987065
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4162465545",
+      "properties": {
+        "@id": "node/4162465545",
+        "indoor": "yes",
+        "level": "0",
+        "name": "Anime World",
+        "opening_hours:signed": "no",
+        "shop": "collector",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.246801,
+          47.2986184
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4190989275",
+      "properties": {
+        "@id": "node/4190989275",
+        "addr:city": "Covington",
+        "addr:housenumber": "16929",
+        "addr:postcode": "98042",
+        "addr:state": "WA",
+        "addr:street": "Southeast 270th Place",
+        "brand": "GameStop",
+        "brand:wikidata": "Q202210",
+        "name": "GameStop",
+        "shop": "video_games",
+        "website": "https://www.gamestop.com/store/us/wa/covington/5358/covington-center-gamestop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1152956,
+          47.358606
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4216604602",
+      "properties": {
+        "@id": "node/4216604602",
+        "addr:city": "Kent",
+        "addr:housenumber": "328",
+        "addr:postcode": "98032",
+        "addr:state": "WA",
+        "addr:street": "West Meeker Street",
+        "check_date": "2025-03-18",
+        "name": "Retro Emporium",
+        "opening_hours": "Tu-Sa 12:00-18:00; Su 12:00-17:00",
+        "shop": "toys"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2361128,
+          47.3814331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4341972787",
+      "properties": {
+        "@id": "node/4341972787",
+        "check_date": "2026-09-03",
+        "name": "Laughing Dragon",
+        "shop": "games"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.0557014,
+          47.5440898
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4341972828",
+      "properties": {
+        "@id": "node/4341972828",
+        "addr:street": "Northwest Gilman Boulevard",
+        "addr:unit": "3",
+        "check_date": "2025-07-23",
+        "name": "Bricks And Minifigs",
+        "shop": "toys",
+        "website": "https://bricksandminifigs.com/issaquah-wa/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.059371,
+          47.546433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4376167997",
+      "properties": {
+        "@id": "node/4376167997",
+        "name": "Blind Dragon Hobbies",
+        "name:en": "Blind Dragon Hobbies",
+        "opening_hours": "Mo-Fr 11:00-21:00; Sa 12:00-21:00; Su 12:00-19:00",
+        "shop": "toys"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2263627,
+          47.4114953
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4400540289",
+      "properties": {
+        "@id": "node/4400540289",
+        "addr:city": "Seattle",
+        "addr:housenumber": "613",
+        "addr:postcode": "98122",
+        "addr:street": "East Pike Street",
+        "check_date": "2025-10-21",
+        "contact:facebook": "PinkGorillaGames",
+        "contact:instagram": "pinkgorillagames",
+        "contact:twitter": "PinkGorillaLLC",
+        "email": "pinkgorillagames@gmail.com",
+        "name": "Pink Gorilla",
+        "opening_hours": "Su-Th 11:00-19:00; Fr-Sa 11:00-21:00",
+        "phone": "+1 206-695-2651",
+        "shop": "video_games",
+        "website": "https://pinkgorillagames.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3237507,
+          47.6139735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4461363919",
+      "properties": {
+        "@id": "node/4461363919",
+        "check_date": "2025-07-27",
+        "name": "Remote Control Hobbies",
+        "shop": "toys"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1102402,
+          47.3575119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4483046845",
+      "properties": {
+        "@id": "node/4483046845",
+        "addr:city": "Shoreline",
+        "addr:housenumber": "15202",
+        "addr:postcode": "98133",
+        "addr:state": "WA",
+        "addr:street": "Aurora Avenue North",
+        "addr:unit": "A",
+        "check_date": "2024-12-14",
+        "name": "Arcane Comics and More",
+        "phone": "+1-206-781-4875",
+        "shop": "books",
+        "website": "https://www.arcanecomicbooks.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3440338,
+          47.739108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4510979937",
+      "properties": {
+        "@id": "node/4510979937",
+        "check_date": "2026-06-04",
+        "name": "Land Of The Living RC World",
+        "shop": "toys"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.0059427,
+          47.3192782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4562997506",
+      "properties": {
+        "@id": "node/4562997506",
+        "addr:city": "Redmond",
+        "addr:housenumber": "7425",
+        "addr:postcode": "98052",
+        "addr:state": "WA",
+        "addr:street": "166th Avenue Northeast",
+        "addr:unit": "C135",
+        "check_date:opening_hours": "2025-09-26",
+        "level": "0",
+        "name": "HobbyTown",
+        "opening_hours": "Su 11:00-19:00; Mo-Sa 10:00-20:00",
+        "phone": "+1-425-558-0312",
+        "shop": "toys",
+        "website": "https://www.hobbytown.com/redmond-wa/l90",
+        "wikidata": "Q5874921",
+        "wikipedia": "en:HobbyTown USA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.119363,
+          47.6703293
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4937964965",
+      "properties": {
+        "@id": "node/4937964965",
+        "addr:city": "Issaquah",
+        "addr:housenumber": "1527",
+        "addr:postcode": "98029",
+        "addr:street": "Highlands Drive Northeast",
+        "name": "Snapdoodle Toys & Games",
+        "shop": "toys"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.0192188,
+          47.5427436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5042049421",
+      "properties": {
+        "@id": "node/5042049421",
+        "addr:city": "Auburn",
+        "addr:housenumber": "1118",
+        "addr:postcode": "98001",
+        "addr:street": "Outlet Collection Way Southwest",
+        "brand": "GameStop",
+        "brand:wikidata": "Q202210",
+        "name": "GameStop",
+        "shop": "video_games",
+        "website": "https://www.gamestop.com/store/us/wa/auburn/5353/auburn-supermall-gamestop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2464248,
+          47.2961234
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5235739217",
+      "properties": {
+        "@id": "node/5235739217",
+        "addr:city": "Bellevue",
+        "addr:housenumber": "13310",
+        "addr:postcode": "98005",
+        "addr:state": "WA",
+        "addr:street": "Bellevue-Redmond Road",
+        "name": "Mox Boarding House",
+        "opening_hours": "Mo-Th 11:00-22:00;Fr 11:00-24:00;Sa 10:00-24:00;Su 10:00-22:00",
+        "phone": "+1-425-326-3050",
+        "shop": "games",
+        "website": "https://www.moxboardinghouse.com/bellevue/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1626011,
+          47.6226862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5374422091",
+      "properties": {
+        "@id": "node/5374422091",
+        "addr:city": "Burien",
+        "addr:country": "US",
+        "addr:housenumber": "126",
+        "addr:postcode": "98166-4601",
+        "addr:state": "WA",
+        "addr:street": "Southwest 148th Street",
+        "addr:unit": "STE C120",
+        "brand": "GameStop",
+        "brand:wikidata": "Q202210",
+        "name": "GameStop",
+        "opening_hours": "Mo-Th 10:00-21:00; Su 10:00-19:00; Fr,Sa 09:00-22:00",
+        "operator": "GameStop",
+        "shop": "video_games",
+        "website": "https://www.gamestop.com/store/us/wa/burien/990/burien-plaza-gamestop",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3359796,
+          47.4718978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5546292123",
+      "properties": {
+        "@id": "node/5546292123",
+        "addr:door": "4",
+        "check_date": "2025-11-19",
+        "name": "DJ's Sportscards",
+        "opening_hours": "Mo-Fr 11:00-19:00; Sa 10:00-18:00; Su off",
+        "shop": "collector"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1635402,
+          47.5045259
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5583694663",
+      "properties": {
+        "@id": "node/5583694663",
+        "addr:city": "Burien",
+        "addr:housenumber": "625",
+        "addr:postcode": "98166",
+        "addr:state": "WA",
+        "addr:street": "Southwest 152nd Street",
+        "check_date": "2026-11-15",
+        "check_date:opening_hours": "2026-11-15",
+        "name": "The Electric Train Shop",
+        "opening_hours": "Tu-Sa 11:00-18:00",
+        "shop": "toys"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.342885,
+          47.4666891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5658983822",
+      "properties": {
+        "@id": "node/5658983822",
+        "addr:city": "Burien",
+        "addr:country": "US",
+        "addr:housenumber": "14439",
+        "addr:postcode": "98166-1423",
+        "addr:state": "WA",
+        "addr:street": "Ambaum Boulevard Southwest",
+        "email": "ancientcomics@hotmail.com",
+        "name": "Ancient Comics",
+        "opening_hours": "Mo-Fr 10:00-20:00; Sa-Su 10:00-19:00",
+        "operator": "Jeff",
+        "phone": "+1-206-243-2002",
+        "shop": "books",
+        "website": "https://ancient-comics.business.site/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.34755,
+          47.4729037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5859916582",
+      "properties": {
+        "@id": "node/5859916582",
+        "addr:housenumber": "1737",
+        "addr:street": "Northwest 56th Street",
+        "addr:unit": "102",
+        "check_date": "2026-06-25",
+        "name": "The Grumpy Old Man's Comics",
+        "opening_hours": "Tu 13:00-17:00; We 13:00-19:00; Th,Fr 13:00-18:00; Sa 12:00-18:00",
+        "shop": "comics",
+        "website": "https://www.grumpyoldmanscomicsartcollectibles.com/",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3805168,
+          47.6692977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5897068735",
+      "properties": {
+        "@id": "node/5897068735",
+        "brand": "GameStop",
+        "brand:wikidata": "Q202210",
+        "name": "GameStop",
+        "shop": "video_games",
+        "website": "https://www.gamestop.com/store/us/wa/federal-way/4441/the-commons-gamestop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3082935,
+          47.3132435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6037538821",
+      "properties": {
+        "@id": "node/6037538821",
+        "addr:city": "Kent",
+        "addr:housenumber": "12916",
+        "addr:postcode": "98030",
+        "addr:state": "WA",
+        "addr:street": "Southeast Kent Kangley Road",
+        "contact:facebook": "https://www.facebook.com/gameshelfkent",
+        "email": "info@gameshelfwa.com",
+        "name": "The Game Shelf",
+        "opening_hours": "Su 10:00-18:00; Mo-Th 10:00-22:00; Fr-Sa 10:00-24:00; PH off",
+        "phone": "+1-253-487-7123",
+        "shop": "games",
+        "website": "https://gameshelfwa.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1690208,
+          47.3595633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6737269586",
+      "properties": {
+        "@id": "node/6737269586",
+        "check_date": "2025-08-02",
+        "level": "0",
+        "name": "Pink Gorilla Import & Retro Gaming",
+        "opening_hours": "Mo-Su 11:00-19:00",
+        "shop": "toys",
+        "website": "https://pinkgorillagames.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3260774,
+          47.5982453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8780316933",
+      "properties": {
+        "@id": "node/8780316933",
+        "name": "AL's Music - Games & Video",
+        "shop": "music"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3139157,
+          47.3254652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9480333528",
+      "properties": {
+        "@id": "node/9480333528",
+        "addr:floor": "1",
+        "addr:housenumber": "156",
+        "addr:street": "Bellevue Square",
+        "brand": "Go! Games & Toys",
+        "brand:wikidata": "Q108312837",
+        "check_date": "2025-03-23",
+        "check_date:opening_hours": "2025-03-23",
+        "level": "0",
+        "name": "Go! Games & Toys",
+        "opening_hours:signed": "no",
+        "shop": "toys",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2037421,
+          47.6148759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9480351811",
+      "properties": {
+        "@id": "node/9480351811",
+        "check_date:opening_hours": "2024-07-10",
+        "name": "Mighty Moose Comics",
+        "opening_hours": "Mo-Sa 11:00-19:00; Su 11:00-18:00",
+        "shop": "collector",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1715429,
+          47.5743874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11014194463",
+      "properties": {
+        "@id": "node/11014194463",
+        "addr:housenumber": "1605",
+        "addr:street": "Cole Street",
+        "check_date": "2024-09-30",
+        "name": "Cole Street Game Vault",
+        "opening_hours": "Mo-Th,Su 11:00-21:00; Fr-Sa 10:00-23:00",
+        "shop": "games"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.98955,
+          47.2036447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12488793429",
+      "properties": {
+        "@id": "node/12488793429",
+        "addr:city": "Kirkland",
+        "addr:housenumber": "14150",
+        "addr:postcode": "98034",
+        "addr:state": "WA",
+        "addr:street": "Juanita Drive Northeast",
+        "name": "Over The Brick",
+        "opening_hours": "Tu-Su 12:00-22:00",
+        "shop": "games"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2440955,
+          47.7295799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12982792265",
+      "properties": {
+        "@id": "node/12982792265",
+        "addr:city": "Seattle",
+        "addr:housenumber": "4517",
+        "addr:postcode": "98116",
+        "addr:state": "WA",
+        "addr:street": "California Avenue Southwest",
+        "level": "1",
+        "name": "Fourth Emerald Games",
+        "shop": "video_games",
+        "website": "https://fourthemeraldgames.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3871359,
+          47.5624176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13064502524",
+      "properties": {
+        "@id": "node/13064502524",
+        "addr:city": "Renton",
+        "addr:housenumber": "4605",
+        "addr:postcode": "98059",
+        "addr:state": "WA",
+        "addr:street": "Northeast 4th Street",
+        "addr:unit": "3",
+        "check_date:currency:XBT": "2026-02-27",
+        "contact:facebook": "https://www.facebook.com/gbvideogames",
+        "currency:XBT": "yes",
+        "email": "gameboundvg@gmail.com",
+        "name": "GameBound Video Games",
+        "opening_hours": "Mo 11:00-18:00; Tu-Sa 11:00-19:00; Su 12:00-16:00",
+        "payment:lightning": "yes",
+        "payment:lightning:operator": "square",
+        "payment:lightning_contactless": "no",
+        "payment:onchain": "no",
+        "phone": "+1-425-282-4365",
+        "second_hand": "yes",
+        "shop": "video_games",
+        "website": "https://www.gameboundvideogames.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1573008,
+          47.4881927
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13295427558",
+      "properties": {
+        "@id": "node/13295427558",
+        "addr:housenumber": "12615",
+        "addr:postcode": "98178",
+        "addr:street": "Renton Avenue South",
+        "check_date": "2025-11-10",
+        "contact:facebook": "groups/300045507017755",
+        "craft": "handicraft",
+        "email": "Emil@skywaymodel.com",
+        "name": "Skyway Model Shop",
+        "opening_hours": "Tu-Sa 10:00-15:00",
+        "phone": "+1-206-772-1211",
+        "shop": "toys",
+        "website": "https://www.skywaymodel.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2399674,
+          47.4908338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13309719989",
+      "properties": {
+        "@id": "node/13309719989",
+        "addr:door": "160",
+        "check_date": "2025-11-16",
+        "name": "Core Hobby",
+        "shop": "collector"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.0104227,
+          47.3264884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13439168711",
+      "properties": {
+        "@id": "node/13439168711",
+        "addr:city": "Seattle",
+        "addr:housenumber": "3727",
+        "addr:state": "WA",
+        "addr:street": "California Avenue Southwest",
+        "level": "1",
+        "name": "Meeples Games",
+        "shop": "games",
+        "website": "https://meeplesgames.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3870788,
+          47.5704266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13597352864",
+      "properties": {
+        "@id": "node/13597352864",
+        "check_date": "2026-04-26",
+        "name": "The Mahjong Corner",
+        "shop": "games"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2005579,
+          47.6099171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13605484060",
+      "properties": {
+        "@id": "node/13605484060",
+        "addr:city": "Kent",
+        "addr:housenumber": "10216",
+        "addr:postcode": "98030-6437",
+        "addr:state": "WA",
+        "addr:street": "Southeast 256th Street",
+        "addr:unit": "103",
+        "check_date": "2026-02-27",
+        "contact:email": "gameboundvg@gmail.com",
+        "contact:facebook": "https://www.facebook.com/gbvideogames",
+        "currency:XBT": "yes",
+        "name": "Gamebound Video Games",
+        "opening_hours": "Mo 11:00-18:00; Tu-Sa 11:00-19:00; Su 12:00-16:00",
+        "payment:lightning": "yes",
+        "payment:lightning:operator": "square",
+        "payment:lightning_contactless": "no",
+        "payment:onchain": "no",
+        "phone": "+1-253-236-2134",
+        "shop": "video_games",
+        "website": "https://www.gameboundvideogames.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2041914,
+          47.3731224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13955999901",
+      "properties": {
+        "@id": "node/13955999901",
+        "check_date": "2026-06-21",
+        "check_date:opening_hours": "2026-06-21",
+        "name": "Shane's Cards",
+        "opening_hours": "Mo-Fr 11:00-19:00; Sa-Su 10:00-18:00",
+        "shop": "collector"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2181694,
+          47.4769561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14109198770",
+      "properties": {
+        "@id": "node/14109198770",
+        "addr:city": "Bellevue",
+        "addr:housenumber": "13555",
+        "addr:postcode": "98005",
+        "addr:state": "WA",
+        "addr:street": "NE Bel Red Rd",
+        "addr:unit": "Suit 208",
+        "amenity": "community_centre",
+        "club": "game",
+        "community_centre": "club_home",
+        "name": "Chill Gaming"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1595945,
+          47.6225904
+        ]
+      }
+    }
+  ]
+}

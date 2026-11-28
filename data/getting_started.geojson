@@ -1,0 +1,453 @@
+{
+  "type": "FeatureCollection",
+  "name": "Getting Started",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3571008,
+          47.6385835
+        ]
+      },
+      "properties": {
+        "name": "Blue Highway Games",
+        "type": "games",
+        "address": "2203 Queen Anne Avenue North, Seattle",
+        "hours": "Mo-Th,Su 10:00-21:00; Fr-Sa 10:00-23:00; Su[-1] 10:00-20:00; PH off",
+        "website": "https://bluehighwaygames.com/",
+        "osm_id": "node/2019051176"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3210517,
+          47.6191274
+        ]
+      },
+      "properties": {
+        "name": "Phoenix Comics & Games",
+        "type": "books",
+        "address": "113 Broadway East, Seattle",
+        "hours": "Mo-Fr 11:00-22:00; Sa,Su 10:00-21:00",
+        "website": "https://shop.phoenixseattle.com/",
+        "osm_id": "node/2077272327"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.38047,
+          47.6649868
+        ]
+      },
+      "properties": {
+        "name": "Mox Boarding House",
+        "type": "games",
+        "address": "5105 Leary Avenue Northwest, Seattle",
+        "hours": "Mo-Th 11:00-22:00; Fr 11:00-24:00; Sa 10:00-24:00; Su 10:00-22:00",
+        "website": "https://www.moxboardinghouse.com/ballard/",
+        "osm_id": "node/2138389827"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3200407,
+          47.6151211
+        ]
+      },
+      "properties": {
+        "name": "Loot Table Café",
+        "type": "games",
+        "address": "911 East Pine Street, Seattle",
+        "hours": "Mo,We-Su 12:00-23:00",
+        "website": "https://loottablecafe.com",
+        "osm_id": "node/2158750797"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3133221,
+          47.6610264
+        ]
+      },
+      "properties": {
+        "name": "Pink Gorilla",
+        "type": "video games",
+        "address": "4341 University Way Northeast, Seattle",
+        "hours": "Mo-Sa 11:00-21:00; Su 11:00-19:00",
+        "website": "https://pinkgorillagames.com/",
+        "osm_id": "node/2323790041"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3450908,
+          47.7011406
+        ]
+      },
+      "properties": {
+        "name": "Game Gurus",
+        "type": "games",
+        "address": "9901 Aurora Avenue North, Seattle",
+        "hours": "Mo-Tu off; We-Th,Su 12:00-18:00; Fr-Sa 12:00-20:00",
+        "website": "https://seattlegamegurus.com",
+        "osm_id": "node/2328651087"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2023639,
+          47.7604964
+        ]
+      },
+      "properties": {
+        "name": "Zulu's Board Game Cafe",
+        "type": "board games",
+        "address": "10234 Main Street, Bothell",
+        "hours": "Mo-We 12:00-23:00, Th-Fr 12:00-24:00, Sa 10:00-24:00, Su 10:00-20:00",
+        "website": "https://zulusgames.com",
+        "osm_id": "node/2367594053"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3098111,
+          47.5950665
+        ]
+      },
+      "properties": {
+        "name": "Crow's Nest Comics",
+        "type": "books",
+        "address": "831 Hiawatha Place South, Seattle",
+        "hours": "Th,Fr 15:00-20:00; Sa,Su 12:00-18:00",
+        "website": "https://crowsnest.quest/",
+        "osm_id": "node/2374136147"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2055851,
+          47.48022
+        ]
+      },
+      "properties": {
+        "name": "D-Pad Retro Gaming & Collectibles",
+        "type": "video games",
+        "address": "227 Wells Avenue South, Renton",
+        "hours": "Mo-Fr 11:00-18:00; Sa-Su 11:00-16:00",
+        "website": "https://dpadretrogaming.com/",
+        "osm_id": "node/2380701867"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3232679,
+          47.6784565
+        ]
+      },
+      "properties": {
+        "name": "ReLoved Gaming and Electronics",
+        "type": "video games",
+        "address": "6823 Oswego Place Northeast, Seattle",
+        "hours": "Mo-Su 10:00-18:00",
+        "website": "https://relovedgaming.com/",
+        "osm_id": "node/2463139458"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.317334,
+          47.6938621
+        ]
+      },
+      "properties": {
+        "name": "Math 'n' Stuff",
+        "type": "games",
+        "address": "8926 Roosevelt Way Northeast, Seattle",
+        "hours": "Tu-Fr 10:51-18:01; Sa 09:53-17:03; Su 11:51-17:09",
+        "website": "https://mathnificent.com/",
+        "osm_id": "node/2463977939"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1200285,
+          47.6698683
+        ]
+      },
+      "properties": {
+        "name": "Marymoor Games",
+        "type": "toys",
+        "address": "16507 Northeast 74th Street, Redmond",
+        "hours": "Su 11:00-19:00; Mo-We 10:00-21:00; Th 10:00-22:00; Fr 10:00+; Sa 10:00-21:00",
+        "website": "https://www.unclesgames.com/",
+        "osm_id": "node/2703202976"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3251369,
+          47.6150856
+        ]
+      },
+      "properties": {
+        "name": "The Tilted Table",
+        "type": "games",
+        "address": "501 East Pine Street, Seattle",
+        "hours": "Mo-Th 16:00-23:00; Fr 16:00-01:00; Sa 14:00-01:00; Su 14:00-23:00",
+        "website": "https://www.gammaraygamestore.com/",
+        "osm_id": "node/2703661948"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3175376,
+          47.6747561
+        ]
+      },
+      "properties": {
+        "name": "Chance Encounter Games",
+        "type": "games",
+        "address": "6317 1/2 Roosevelt Way Northeast, Seattle",
+        "hours": "Mo-Tu off; We-Su 13:00-22:00",
+        "website": "https://chanceencounter.games",
+        "osm_id": "node/2995180484"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.119363,
+          47.6703293
+        ]
+      },
+      "properties": {
+        "name": "HobbyTown",
+        "type": "toys",
+        "address": "7425 166th Avenue Northeast, Redmond",
+        "hours": "Su 11:00-19:00; Mo-Sa 10:00-20:00",
+        "website": "https://www.hobbytown.com/redmond-wa/l90",
+        "osm_id": "node/4562997506"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1626011,
+          47.6226862
+        ]
+      },
+      "properties": {
+        "name": "Mox Boarding House",
+        "type": "games",
+        "address": "13310 Bellevue-Redmond Road, Bellevue",
+        "hours": "Mo-Th 11:00-22:00;Fr 11:00-24:00;Sa 10:00-24:00;Su 10:00-22:00",
+        "website": "https://www.moxboardinghouse.com/bellevue/",
+        "osm_id": "node/5235739217"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.34755,
+          47.4729037
+        ]
+      },
+      "properties": {
+        "name": "Ancient Comics",
+        "type": "books",
+        "address": "14439 Ambaum Boulevard Southwest, Burien",
+        "hours": "Mo-Fr 10:00-20:00; Sa-Su 10:00-19:00",
+        "website": "https://ancient-comics.business.site/",
+        "osm_id": "node/5658983822"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3805168,
+          47.6692977
+        ]
+      },
+      "properties": {
+        "name": "The Grumpy Old Man's Comics",
+        "type": "comics",
+        "address": "1737 Northwest 56th Street",
+        "hours": "Tu 13:00-17:00; We 13:00-19:00; Th,Fr 13:00-18:00; Sa 12:00-18:00",
+        "website": "https://www.grumpyoldmanscomicsartcollectibles.com/",
+        "osm_id": "node/5859916582"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1690208,
+          47.3595633
+        ]
+      },
+      "properties": {
+        "name": "The Game Shelf",
+        "type": "games",
+        "address": "12916 Southeast Kent Kangley Road, Kent",
+        "hours": "Su 10:00-18:00; Mo-Th 10:00-22:00; Fr-Sa 10:00-24:00; PH off",
+        "website": "https://gameshelfwa.com",
+        "osm_id": "node/6037538821"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1573008,
+          47.4881927
+        ]
+      },
+      "properties": {
+        "name": "GameBound Video Games",
+        "type": "video games",
+        "address": "4605 Northeast 4th Street, Renton",
+        "hours": "Mo 11:00-18:00; Tu-Sa 11:00-19:00; Su 12:00-16:00",
+        "website": "https://www.gameboundvideogames.com",
+        "osm_id": "node/13064502524"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1799811,
+          47.7124996
+        ]
+      },
+      "properties": {
+        "name": "Snapdoodle Toys & Games",
+        "type": "toys",
+        "address": "11901 Northeast Village Plaza, Kirkland",
+        "hours": "Mo-Fr 11:00-20:00; Sa 10:00-20:00; Su 11:00-18:00",
+        "website": "https://snapdoodletoys.com",
+        "osm_id": "way/1365269574"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3872868,
+          47.5608924
+        ]
+      },
+      "properties": {
+        "name": "The Missing Piece",
+        "type": "games",
+        "address": "4707 California Avenue Southwest, Seattle",
+        "website": "https://www.themissingpiecegames.com",
+        "osm_id": "node/441028241"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3132834,
+          47.6626509
+        ]
+      },
+      "properties": {
+        "name": "Al's Music & Games",
+        "type": "electronics",
+        "address": "4547 University Way Northeast, Seattle",
+        "hours": "Mo-Su 11:00-21:00",
+        "website": "https://www.hifilofi.shop/",
+        "osm_id": "node/1158400559"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2353824,
+          47.3846865
+        ]
+      },
+      "properties": {
+        "name": "Warhammer",
+        "type": "games",
+        "address": "417 Ramsay Way, Kent",
+        "hours": "Tu-Fr 12:00-19:00; Sa 12:00-20:00",
+        "osm_id": "way/353930775"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2440955,
+          47.7295799
+        ]
+      },
+      "properties": {
+        "name": "Over The Brick",
+        "type": "games",
+        "address": "14150 Juanita Drive Northeast, Kirkland",
+        "hours": "Tu-Su 12:00-22:00",
+        "osm_id": "node/12488793429"
+      }
+    }
+  ]
+}

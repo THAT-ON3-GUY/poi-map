@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Places Map</title>
+
+  <!-- Leaflet (map library) and the Leaflet geocoder plugin (address search) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet-control-geocoder@2.4.0/dist/Control.Geocoder.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="map"></div>
+
+  <!-- Side panel: collections, adding places, public map data -->
+  <aside id="panel">
+    <button id="panelToggle" aria-expanded="true" aria-controls="panelBody">☰ My collections</button>
+
+    <div id="panelBody">
+      <section>
+        <h2>My collections</h2>
+        <p class="hint">Check a collection to show it on the map. Click its name to zoom to it.</p>
+        <ul id="collectionList"></ul>
+        <div class="row">
+          <button id="newCollectionBtn">+ New collection</button>
+          <button id="importBtn" title="Load a collection from a .geojson file">Import</button>
+        </div>
+        <button id="restoreTutorialBtn" class="link" hidden>Restore the Getting Started tutorial</button>
+      </section>
+
+      <section>
+        <h2>Add places</h2>
+        <button id="addPlaceBtn" class="wide">+ Add a place by clicking the map</button>
+        <p class="hint">You can also search an address (top left), or click any public place and press ★ Save.</p>
+      </section>
+
+      <section>
+        <h2>Public map data</h2>
+        <div id="categoryList"></div>
+        <button id="searchAreaBtn" class="wide">Search this area</button>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="legend">
+        <span><svg width="12" height="18" viewBox="0 0 26 38" aria-hidden="true"><path d="M13 0C5.8 0 0 5.8 0 13c0 9.7 13 25 13 25s13-15.3 13-25C26 5.8 20.2 0 13 0z" fill="#555"/></svg> Your saved places</span>
+        <span><span class="dot" style="background:#7a3cff"></span> Public places (OpenStreetMap)</span>
+      </section>
+    </div>
+  </aside>
+
+  <input type="file" id="importFile" accept=".geojson,.json,application/geo+json" hidden>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet-control-geocoder@2.4.0/dist/Control.Geocoder.js"></script>
+
+  <!-- App code, loaded in order -->
+  <script src="js/markers.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/publicData.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
