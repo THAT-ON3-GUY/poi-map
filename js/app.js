@@ -16,6 +16,7 @@ const publicLayer = L.layerGroup().addTo(map);   // round dots: public OSM place
 const collectionLayers = new Map();              // collection id -> layer of pins
 
 const $ = id => document.getElementById(id);
+// Show a message in the panel's status line.
 const setStatus = msg => { $('status').textContent = msg; };
 
 // Small helper for building DOM elements without innerHTML.
@@ -51,6 +52,7 @@ function renderCollections() {
   renderPanel();
 }
 
+// Build the popup for a saved place: its details, notes, tutorial tip and a Remove button.
 function savedPlacePopup(collection, feature) {
   const p = feature.properties;
   const div = el('div', { class: 'popup' });
@@ -68,6 +70,7 @@ function savedPlacePopup(collection, feature) {
   return div;
 }
 
+// Show a collection (if hidden) and zoom the map to fit all of its places.
 function zoomToCollection(c) {
   if (!c.visible) { Store.setVisible(c.id, true); renderCollections(); }
   const points = c.features.map(f => [f.geometry.coordinates[1], f.geometry.coordinates[0]]);
@@ -104,6 +107,7 @@ function renderPanel() {
   $('restoreTutorialBtn').hidden = Store.hasTutorial();
 }
 
+// Ask for a name and create a new, empty collection. Returns it, or null if cancelled.
 function newCollection() {
   const name = prompt('Name for the new collection:', 'Hikes to Try');
   if (!name || !name.trim()) return null;
@@ -113,17 +117,20 @@ function newCollection() {
   return c;
 }
 
+// Ask for a new name for a collection and save it.
 function renameCollection(c) {
   const name = prompt('Rename collection:', c.name);
   if (name && name.trim()) { Store.renameCollection(c.id, name.trim()); renderCollections(); }
 }
 
+// Delete a collection and its places after the user confirms.
 function deleteCollection(c) {
   if (!confirm(`Delete "${c.name}" and its ${c.features.length} places? This can't be undone.`)) return;
   Store.deleteCollection(c.id);
   renderCollections();
 }
 
+// Download a collection as a .geojson file (backup, or to load on another device).
 function exportCollection(c) {
   const blob = new Blob([JSON.stringify(Store.toGeoJSON(c.id), null, 2)], { type: 'application/geo+json' });
   const a = el('a', { href: URL.createObjectURL(blob), download: c.name.replace(/[^\w-]+/g, '_') + '.geojson' });
@@ -133,6 +140,7 @@ function exportCollection(c) {
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
 
+// Read a .geojson file the user picked and add it as a new collection.
 async function importCollection(file) {
   try {
     const c = Store.importGeoJSON(JSON.parse(await file.text()), file.name.replace(/\.(geo)?json$/i, ''));
@@ -158,9 +166,11 @@ function renderCategories() {
   }
 }
 
+// The public-data categories (game shops, trailheads, parks) that are currently checked.
 const selectedCategories = () =>
   [...document.querySelectorAll('#categoryList input:checked')].map(i => i.value);
 
+// Draw public OpenStreetMap places as round dots, colored by category.
 function showPublicPlaces(places) {
   publicLayer.clearLayers();
   for (const place of places) {
@@ -174,6 +184,7 @@ function showPublicPlaces(places) {
   }
 }
 
+// Build the popup for a public place, with a button to save it to a collection.
 function publicPlacePopup(props, latlng) {
   const div = el('div', { class: 'popup' });
   div.innerHTML = infoHtml(props);
@@ -184,6 +195,7 @@ function publicPlacePopup(props, latlng) {
 }
 
 let publicRequest = 0; // so an older, slower request can't overwrite a newer one
+// Load public places for the checked categories in the current map view, with the snapshot as a backup.
 async function loadPublicData() {
   const request = ++publicRequest;
   const cats = selectedCategories();
@@ -231,6 +243,7 @@ L.Control.geocoder({ defaultMarkGeocode: false, placeholder: 'Search an address 
   })
   .addTo(map);
 
+// Look up the street address of a point on the map (Nominatim). Returns '' if it fails.
 async function reverseGeocode(latlng) {
   try {
     const url = `https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=${latlng.lat}&lon=${latlng.lng}`;
@@ -240,6 +253,7 @@ async function reverseGeocode(latlng) {
 }
 
 let addingMode = false;
+// Turn "click the map to add a place" mode on or off, updating the cursor and button.
 function setAddingMode(on) {
   addingMode = on;
   map.getContainer().style.cursor = on ? 'crosshair' : '';
@@ -258,6 +272,7 @@ function defaultTarget() {
   return (Store.get(Store.state.lastTarget) || cols.find(c => !c.tutorial) || cols[0] || {}).id;
 }
 
+// Open a form at a point for saving a place: collection, name, address, hours and notes.
 function openAddForm(latlng, prefill) {
   const ll = L.latLng(latlng);
   if (!Store.state.collections.length) Store.createCollection('My Places');
@@ -321,16 +336,19 @@ $('panelToggle').onclick = () => {
   $('panelToggle').setAttribute('aria-expanded', String(!collapsed));
 };
 $('newCollectionBtn').onclick = newCollection;
+// Import button: open the file picker.
 $('importBtn').onclick = () => $('importFile').click();
 $('importFile').onchange = e => {
   const file = e.target.files[0];
   e.target.value = '';
   if (file) importCollection(file);
 };
+// Restore tutorial link: reload the Getting Started collection and zoom to it.
 $('restoreTutorialBtn').onclick = async () => {
   try { const c = await Store.seedTutorial(); renderCollections(); zoomToCollection(c); }
   catch (e) { setStatus('Could not load the tutorial file.'); }
 };
+// Add-a-place button: toggle click-to-add mode.
 $('addPlaceBtn').onclick = () => setAddingMode(!addingMode);
 $('searchAreaBtn').onclick = loadPublicData;
 
@@ -345,10 +363,12 @@ function renderAccount() {
   if (Cloud.user) $('userName').textContent = Cloud.displayName();
 }
 
+// Sign-in button: send the user to Google, which returns them here signed in.
 $('signInBtn').onclick = async () => {
   try { await Cloud.signIn(); } // the page goes to Google, then comes back signed in
   catch (e) { setStatus('Sign-in failed: ' + (e.message || e)); }
 };
+// Sign-out button: clear this account's copy from the browser, sign out and reload.
 $('signOutBtn').onclick = async () => {
   Store.forgetCloudCache();
   await Cloud.signOut();
@@ -366,6 +386,7 @@ async function loadLocalCollections() {
   }
 }
 
+// Start the app: load collections (cloud if signed in, otherwise this browser), draw them, then load public data.
 async function init() {
   if (window.innerWidth <= 600) $('panel').classList.add('collapsed');
   renderCategories();

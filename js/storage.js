@@ -18,7 +18,9 @@ const TUTORIAL_TIPS = [
   'Signed out, your collections save in this browser. Sign in with Google to keep them in sync on every device.'
 ];
 
+// Read and parse a saved value from localStorage. Returns null if missing or unreadable.
 const readJSON = key => { try { return JSON.parse(localStorage.getItem(key)); } catch (e) { return null; } };
+// Save a value to localStorage as JSON. Logs a warning if storage is full or blocked.
 const writeJSON = (key, value) => {
   try { localStorage.setItem(key, JSON.stringify(value)); }
   catch (e) { console.warn('Could not save to this browser:', e); }
@@ -29,6 +31,7 @@ const Store = {
   mode: 'local',   // 'local' (signed out) or 'cloud' (signed in)
   userId: null,
 
+  // The localStorage key to save under: signed-out data, or this user's cloud copy.
   storageKey() { return this.mode === 'cloud' ? CLOUD_CACHE_PREFIX + this.userId : STORAGE_KEY; },
 
   // Signed out. Returns true if saved data existed (returning visitor), false on a first visit.
@@ -87,6 +90,7 @@ const Store = {
     if (this.mode === 'cloud' && change) Cloud.push(change);
   },
 
+  // Make a unique ID (a UUID, which the database also requires).
   newId() {
     return (window.crypto && crypto.randomUUID) ? crypto.randomUUID()
       : 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, ch => {
@@ -95,9 +99,12 @@ const Store = {
         });
   },
 
+  // Find a collection by its ID.
   get(id) { return this.state.collections.find(c => c.id === id); },
+  // True if the Getting Started collection is present.
   hasTutorial() { return this.state.collections.some(c => c.tutorial); },
 
+  // Pick a pin color that no other collection is using yet.
   nextColor() {
     const used = this.state.collections.map(c => c.color);
     return PALETTE.find(c => !used.includes(c)) || PALETTE[this.state.collections.length % PALETTE.length];
@@ -110,15 +117,20 @@ const Store = {
     this.commit({ upsert: c });
     return c;
   },
+  // Change some fields of a collection and save it.
   update(id, changes) {
     const c = this.get(id);
     if (!c) return;
     Object.assign(c, changes);
     this.commit({ upsert: c });
   },
+  // Rename a collection.
   renameCollection(id, name) { this.update(id, { name }); },
+  // Change a collection's pin color.
   setColor(id, color) { this.update(id, { color }); },
+  // Show or hide a collection on the map.
   setVisible(id, visible) { this.update(id, { visible }); },
+  // Delete a collection and all of its places.
   deleteCollection(id) {
     this.state.collections = this.state.collections.filter(c => c.id !== id);
     if (this.state.lastTarget === id) this.state.lastTarget = null;
@@ -139,6 +151,7 @@ const Store = {
     this.state.lastTarget = collectionId;
     this.commit({ upsert: c });
   },
+  // Remove one place from a collection.
   removePlace(collectionId, placeId) {
     const c = this.get(collectionId);
     if (!c) return;
@@ -151,6 +164,7 @@ const Store = {
     const c = this.get(id);
     return { type: 'FeatureCollection', name: c.name, color: c.color, features: c.features };
   },
+  // Turn a GeoJSON FeatureCollection into a new collection (points only).
   importGeoJSON(fc, fallbackName) {
     if (!fc || !Array.isArray(fc.features)) throw new Error('Not a GeoJSON FeatureCollection');
     const features = fc.features

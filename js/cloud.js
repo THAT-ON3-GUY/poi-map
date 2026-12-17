@@ -15,6 +15,7 @@ const Cloud = {
   queue: Promise.resolve(), // cloud writes run one at a time, in order
   onError: null,            // app.js sets this to show sync problems
 
+  // True if the Supabase library loaded, so sign-in can be offered.
   available() { return !!this.client; },
 
   // Returns the signed-in user, or null. Also finishes a sign-in after Google redirects back.
@@ -26,6 +27,7 @@ const Cloud = {
     return this.user;
   },
 
+  // Start Google sign-in. The browser goes to Google and comes back to this page.
   async signIn() {
     const { error } = await this.client.auth.signInWithOAuth({
       provider: 'google',
@@ -34,11 +36,13 @@ const Cloud = {
     if (error) throw error;
   },
 
+  // Sign out of Supabase on this device.
   async signOut() {
     await this.client.auth.signOut();
     this.user = null;
   },
 
+  // The signed-in user's name (or email) to show in the panel.
   displayName() {
     const m = this.user?.user_metadata || {};
     return m.full_name || m.name || this.user?.email || 'your account';
@@ -49,11 +53,13 @@ const Cloud = {
     return { id: c.id, name: c.name, color: c.color, visible: c.visible,
              tutorial: !!c.tutorial, features: c.features, updated_at: new Date().toISOString() };
   },
+  // Convert a database row back into a collection object.
   fromRow(r) {
     return { id: r.id, name: r.name, color: r.color, visible: r.visible,
              tutorial: r.tutorial, features: r.features || [] };
   },
 
+  // Load all of the signed-in user's collections, oldest first.
   async fetchCollections() {
     const { data, error } = await this.client
       .from('collections').select('*').order('created_at', { ascending: true });
@@ -61,6 +67,7 @@ const Cloud = {
     return data.map(r => this.fromRow(r));
   },
 
+  // Save several collections at once (used when uploading signed-out collections).
   async upsertMany(collections) {
     if (!collections.length) return;
     const { error } = await this.client.from('collections').upsert(collections.map(c => this.toRow(c)));
