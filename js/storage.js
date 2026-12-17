@@ -1,8 +1,10 @@
-// storage.js — personal collections, saved in this browser (localStorage).
-// Every change is saved automatically, so collections are still there next visit.
-// Later, this is the one file that changes to add Google sign-in + cloud sync.
+// storage.js — personal collections.
+// Signed out: saved in this browser (localStorage) automatically.
+// Signed in:  every change is also sent to the cloud (cloud.js), and the browser
+//             keeps a copy so the map loads instantly.
 
-const STORAGE_KEY = 'poiMap.v1';
+const STORAGE_KEY = 'poiMap.v1';               // signed-out collections
+const CLOUD_CACHE_PREFIX = 'poiMap.cloud.';    // + user id: signed-in copy
 const TUTORIAL_URL = 'data/getting_started.geojson';
 const PALETTE = ['#e4572e', '#2e86ab', '#3bb273', '#f2a541', '#8e44ad', '#d81159', '#1b998b', '#5c6bc0'];
 
@@ -13,29 +15,84 @@ const TUTORIAL_TIPS = [
   'Round dots are live public map data. Click one and press ★ Save to add it to your own collection.',
   'Click "+ Add a place by clicking the map", then click anywhere — the address fills in automatically.',
   'Make as many collections as you like ("Hikes to Try", "Date night"…) with "+ New collection". Click the color square to change a collection\'s pin color.',
-  'Your collections save automatically in this browser. Use ⤓ to download a backup file, and Import to load it on another device.'
+  'Signed out, your collections save in this browser. Sign in with Google to keep them in sync on every device.'
 ];
+
+const readJSON = key => { try { return JSON.parse(localStorage.getItem(key)); } catch (e) { return null; } };
+const writeJSON = (key, value) => {
+  try { localStorage.setItem(key, JSON.stringify(value)); }
+  catch (e) { console.warn('Could not save to this browser:', e); }
+};
 
 const Store = {
   state: { collections: [], lastTarget: null },
+  mode: 'local',   // 'local' (signed out) or 'cloud' (signed in)
+  userId: null,
 
-  // Returns true if saved data existed (returning visitor), false on a first visit.
+  storageKey() { return this.mode === 'cloud' ? CLOUD_CACHE_PREFIX + this.userId : STORAGE_KEY; },
+
+  // Signed out. Returns true if saved data existed (returning visitor), false on a first visit.
   load() {
-    try {
-      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
-      if (saved && Array.isArray(saved.collections)) { this.state = saved; return true; }
-    } catch (e) { /* storage unavailable or corrupt: start fresh */ }
+    const saved = readJSON(STORAGE_KEY);
+    if (saved && Array.isArray(saved.collections)) { this.state = saved; return true; }
     return false;
   },
 
-  save() {
-    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(this.state)); }
-    catch (e) { console.warn('Could not save collections:', e); }
+  // Signed in. Uploads anything saved while signed out, then loads the account's collections.
+  async loadCloud(user) {
+    this.mode = 'cloud';
+    this.userId = user.id;
+
+    // Show the cached copy immediately (if this device has one) while the cloud loads.
+    const cache = readJSON(this.storageKey());
+    if (cache && Array.isArray(cache.collections)) this.state = cache;
+
+    const cloudCollections = await Cloud.fetchCollections();
+
+    // Upload collections made while signed out. Skip empty ones, and only bring the
+    // tutorial along if this account has nothing yet (so it isn't duplicated).
+    const local = readJSON(STORAGE_KEY);
+    if (local && Array.isArray(local.collections)) {
+      const firstTime = cloudCollections.length === 0;
+      const uploads = local.collections.filter(c =>
+        !cloudCollections.some(cc => cc.id === c.id) &&
+        (c.tutorial ? firstTime : c.features.length > 0));
+      await Cloud.upsertMany(uploads);
+      cloudCollections.push(...uploads);
+      localStorage.removeItem(STORAGE_KEY); // uploaded: don't upload it again
+    }
+
+    cloudCollections.sort((a, b) => (b.tutorial === true) - (a.tutorial === true));
+    this.state = { collections: cloudCollections, lastTarget: this.state.lastTarget || null };
+    writeJSON(this.storageKey(), this.state);
+
+    // Make sure there's somewhere to save new places besides the tutorial.
+    if (!this.state.collections.some(c => !c.tutorial)) this.createCollection('My Places');
+  },
+
+  // If loading from the cloud fails, fall back to this browser's signed-out collections.
+  useLocalMode() {
+    this.mode = 'local';
+    this.userId = null;
+    this.state = { collections: [], lastTarget: null };
+    return this.load();
+  },
+
+  // On sign-out, remove this account's copy from the browser (matters on shared computers).
+  forgetCloudCache() { if (this.userId) localStorage.removeItem(CLOUD_CACHE_PREFIX + this.userId); },
+
+  // Save locally, and send the change to the cloud when signed in.
+  commit(change) {
+    writeJSON(this.storageKey(), this.state);
+    if (this.mode === 'cloud' && change) Cloud.push(change);
   },
 
   newId() {
     return (window.crypto && crypto.randomUUID) ? crypto.randomUUID()
-      : Date.now().toString(36) + Math.random().toString(36).slice(2);
+      : 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, ch => {
+          const r = Math.random() * 16 | 0;
+          return (ch === 'x' ? r : (r & 0x3 | 0x8)).toString(16);
+        });
   },
 
   get(id) { return this.state.collections.find(c => c.id === id); },
@@ -50,16 +107,22 @@ const Store = {
   createCollection(name, { color, features = [], tutorial = false, atStart = false } = {}) {
     const c = { id: this.newId(), name, color: color || this.nextColor(), visible: true, features, tutorial };
     atStart ? this.state.collections.unshift(c) : this.state.collections.push(c);
-    this.save();
+    this.commit({ upsert: c });
     return c;
   },
-  renameCollection(id, name) { const c = this.get(id); if (c) { c.name = name; this.save(); } },
-  setColor(id, color) { const c = this.get(id); if (c) { c.color = color; this.save(); } },
-  setVisible(id, visible) { const c = this.get(id); if (c) { c.visible = visible; this.save(); } },
+  update(id, changes) {
+    const c = this.get(id);
+    if (!c) return;
+    Object.assign(c, changes);
+    this.commit({ upsert: c });
+  },
+  renameCollection(id, name) { this.update(id, { name }); },
+  setColor(id, color) { this.update(id, { color }); },
+  setVisible(id, visible) { this.update(id, { visible }); },
   deleteCollection(id) {
     this.state.collections = this.state.collections.filter(c => c.id !== id);
     if (this.state.lastTarget === id) this.state.lastTarget = null;
-    this.save();
+    this.commit({ remove: id });
   },
 
   // ---------- Places ----------
@@ -74,16 +137,16 @@ const Store = {
     });
     c.visible = true;
     this.state.lastTarget = collectionId;
-    this.save();
+    this.commit({ upsert: c });
   },
   removePlace(collectionId, placeId) {
     const c = this.get(collectionId);
     if (!c) return;
     c.features = c.features.filter(f => f.properties.id !== placeId);
-    this.save();
+    this.commit({ upsert: c });
   },
 
-  // ---------- Files (backup / move between devices) ----------
+  // ---------- Files (backup / share) ----------
   toGeoJSON(id) {
     const c = this.get(id);
     return { type: 'FeatureCollection', name: c.name, color: c.color, features: c.features };
@@ -108,7 +171,7 @@ const Store = {
       geometry: f.geometry,
       properties: { ...f.properties, id: this.newId(), ...(TUTORIAL_TIPS[i] ? { tip: TUTORIAL_TIPS[i] } : {}) }
     }));
-    this.state.collections = this.state.collections.filter(c => !c.tutorial);
+    for (const old of this.state.collections.filter(c => c.tutorial)) this.deleteCollection(old.id);
     return this.createCollection('Getting Started', { color: '#e4572e', features, tutorial: true, atStart: true });
   }
 };

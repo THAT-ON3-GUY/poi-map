@@ -11,7 +11,7 @@ How to use it:
 - **Add your own place:** press **+ Add a place by clicking the map**, then click a spot. The address is looked up automatically.
 - **Search:** use the search box in the top left to find any address or place.
 
-Collections are saved automatically in your browser, so they are still there when you come back.
+Collections are saved automatically in your browser, so they are still there when you come back. You can also **Sign in with Google** to keep your collections in sync across devices. Anything you saved before signing in is uploaded to your account.
 
 **Data sources:** place data comes from [OpenStreetMap](https://www.openstreetmap.org/copyright) (© OpenStreetMap contributors, ODbL). Live data is queried through the [Overpass API](https://overpass-api.de/), address search uses [Nominatim](https://nominatim.openstreetmap.org/), and the Getting Started collection is a cleaned export of King County game shops made with [Overpass Turbo](https://overpass-turbo.eu/).
 
@@ -29,6 +29,7 @@ The app is written in **HTML, CSS and JavaScript** with no build step. Libraries
 - [Leaflet.js](https://leafletjs.com/) 1.9.4: the interactive map, markers and popups
 - [Leaflet Control Geocoder](https://github.com/perliedman/leaflet-control-geocoder): the address search box (Nominatim)
 - OpenStreetMap map tiles, the Overpass API for live data, and the browser's `localStorage` for saving collections
+- [Supabase](https://supabase.com/) (supabase-js 2): Google sign-in and a Postgres database for syncing collections, protected by row-level security
 
 # Useful Websites
 
@@ -41,6 +42,6 @@ The app is written in **HTML, CSS and JavaScript** with no build step. Libraries
 
 # Future Work
 
-- Add optional Google sign-in (Supabase) so collections sync across devices
 - Let users make a collection public and share it with a link
 - Edit a saved place's details and move its pin after saving
+- Sync changes live between two open devices instead of on page load

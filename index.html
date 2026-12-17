@@ -18,6 +18,17 @@
     <button id="panelToggle" aria-expanded="true" aria-controls="panelBody">☰ My collections</button>
 
     <div id="panelBody">
+      <section id="account" hidden>
+        <div id="signedOut">
+          <p class="hint">Sign in to keep your collections in sync on every device.</p>
+          <button id="signInBtn" class="wide google">Sign in with Google</button>
+        </div>
+        <div id="signedIn" hidden>
+          <p class="hint">Signed in as <b id="userName"></b>. Your collections sync automatically.</p>
+          <button id="signOutBtn" class="wide">Sign out</button>
+        </div>
+      </section>
+
       <section>
         <h2>My collections</h2>
         <p class="hint">Check a collection to show it on the map. Click its name to zoom to it.</p>
@@ -53,9 +64,12 @@
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://unpkg.com/leaflet-control-geocoder@2.4.0/dist/Control.Geocoder.js"></script>
+  <!-- Supabase: Google sign-in + cloud storage (optional; the map works without it) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
   <!-- App code, loaded in order -->
   <script src="js/markers.js"></script>
+  <script src="js/cloud.js"></script>
   <script src="js/storage.js"></script>
   <script src="js/publicData.js"></script>
   <script src="js/app.js"></script>

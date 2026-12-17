@@ -1,7 +1,14 @@
 // publicData.js — live public places from OpenStreetMap (via the Overpass API),
 // with a saved snapshot as a backup if the live server is down.
 
-const OVERPASS_URL = 'https://overpass-api.de/api/interpreter';
+// Public Overpass servers, tried in order. The main one is sometimes overloaded,
+// so if it errors or is slow, the next one is tried.
+const OVERPASS_SERVERS = [
+  'https://overpass-api.de/api/interpreter',
+  'https://overpass.private.coffee/api/interpreter',
+  'https://overpass.kumi.systems/api/interpreter'
+];
+const REQUEST_TIMEOUT_MS = 12000; // give up on a server after 12 seconds
 
 // Each category is a set of OpenStreetMap tag filters plus its own marker color.
 const CATEGORIES = {
@@ -46,9 +53,7 @@ async function fetchPublicPlaces(bounds, categoryKeys) {
     .join('');
   const query = `[out:json][timeout:25];(${statements});out center 400;`;
 
-  const res = await fetch(OVERPASS_URL, { method: 'POST', body: new URLSearchParams({ data: query }) });
-  if (!res.ok) throw new Error('Overpass returned ' + res.status);
-  const json = await res.json();
+  const json = await queryOverpass(query);
 
   return json.elements
     .map(el => ({
@@ -58,6 +63,32 @@ async function fetchPublicPlaces(bounds, categoryKeys) {
       category: categoryOf(el.tags || {})
     }))
     .filter(p => p.lat != null && p.lng != null && p.tags.name);
+}
+
+// Send a query to each server in turn until one returns valid data.
+async function queryOverpass(query) {
+  let lastError;
+  for (const url of OVERPASS_SERVERS) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
+    try {
+      const res = await fetch(url, {
+        method: 'POST',
+        body: new URLSearchParams({ data: query }),
+        signal: controller.signal
+      });
+      if (!res.ok) throw new Error(`returned ${res.status}`);
+      const json = await res.json(); // an error page isn't JSON, so this throws
+      if (!Array.isArray(json.elements)) throw new Error('unexpected response');
+      return json;
+    } catch (e) {
+      lastError = e;
+      console.warn(`Overpass server ${url} failed:`, e.message || e);
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+  throw lastError || new Error('All Overpass servers failed');
 }
 
 // Backup: the cleaned King County game-shop snapshot that ships with the site.

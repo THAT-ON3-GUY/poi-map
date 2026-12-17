@@ -337,16 +337,53 @@ $('searchAreaBtn').onclick = loadPublicData;
 // =====================================================================
 //  Start-up
 // =====================================================================
-async function init() {
-  if (window.innerWidth <= 600) $('panel').classList.add('collapsed');
-  renderCategories();
+// ---------- Account (optional Google sign-in) ----------
+function renderAccount() {
+  $('account').hidden = !Cloud.available();
+  $('signedOut').hidden = !!Cloud.user;
+  $('signedIn').hidden = !Cloud.user;
+  if (Cloud.user) $('userName').textContent = Cloud.displayName();
+}
 
+$('signInBtn').onclick = async () => {
+  try { await Cloud.signIn(); } // the page goes to Google, then comes back signed in
+  catch (e) { setStatus('Sign-in failed: ' + (e.message || e)); }
+};
+$('signOutBtn').onclick = async () => {
+  Store.forgetCloudCache();
+  await Cloud.signOut();
+  location.reload(); // start fresh as a signed-out visitor
+};
+Cloud.onError = err => setStatus('Could not sync to your account: ' + (err.message || err));
+
+// Signed-out visitors: browser storage, with the tutorial on a first visit.
+async function loadLocalCollections() {
   const returningVisitor = Store.load();
   if (!returningVisitor) {
     try { await Store.seedTutorial(); }
     catch (e) { setStatus('Could not load the Getting Started tutorial. Are you running a local server?'); }
     Store.createCollection('My Places');
   }
+}
+
+async function init() {
+  if (window.innerWidth <= 600) $('panel').classList.add('collapsed');
+  renderCategories();
+
+  const user = await Cloud.currentUser().catch(() => null);
+  if (user) {
+    try {
+      await Store.loadCloud(user);
+    } catch (e) {
+      console.warn('Cloud load failed:', e);
+      Cloud.user = null;
+      if (!Store.useLocalMode()) await loadLocalCollections();
+      setStatus('Could not load your account’s collections (' + (e.message || e) + '). Showing this browser’s collections instead.');
+    }
+  } else {
+    await loadLocalCollections();
+  }
+  renderAccount();
   renderCollections();
 
   // Start in Seattle right away, then move to the user's location if they allow it.
